@@ -51,3 +51,7 @@ Saving overwrites the local map file; use a copy when experimenting.
 ## Learning context and limits
 
 This is a small desktop learning exercise, not a finished commercial game. It has no installer, automated gameplay suite, or newly verified cross-platform distribution. Zelda references and existing art do not imply affiliation with Nintendo or permission to reuse third-party assets. Existing source and asset credits are preserved; no new license is asserted.
+
+## Latest build check
+
+November 27, 2026: all Java sources compiled successfully. This check covers compilation. The interactive game and map editor require a separate play-through.
